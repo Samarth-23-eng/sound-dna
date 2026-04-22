@@ -22,7 +22,7 @@ export default function AnalyzePage() {
 
     setIsLoading(true);
     try {
-      const res = await fetch(`http://localhost:5000/api/search?q=${encodeURIComponent(searchQuery)}`);
+      const res = await fetch(`/api/search?q=${encodeURIComponent(searchQuery)}`);
       const json = await res.json();
 
       console.log("Search API Response:", json);
